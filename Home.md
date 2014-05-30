@@ -7,3 +7,5 @@ There are some bugs in the released files:
  * Version 2.2. There is a zip problem.
  * Version 4.0.3. There are coding problem. Also, the Mac files not included.
  * Version 4.0.4. There are coding problem. Also, the Mac files not included.
+
+There is another project that takes the sources from SourceForge, however it was a short time development: https://github.com/andl/benchmarkSQL
