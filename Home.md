@@ -9,3 +9,5 @@ There are some bugs in the released files:
  * Version 4.0.4. There are coding problem. Also, the Mac files not included.
 
 There is another project that takes the sources from SourceForge, however it was a short time development: https://github.com/andl/benchmarkSQL
+
+This article explain a real test using BenchmarkSQL. You can use it in order to create your own performance test: http://www.redhat.com/pdf/rhel/bmsql-postgres-sqlsrvr-v1.0-1.pdf
